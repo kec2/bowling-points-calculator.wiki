@@ -1,0 +1,17 @@
+= Welcome to the BowlingPointsCalculator wiki!
+
+This project is build using gradle.
+
+Open a prompt/command line
+
+[source]
+----
+gradlew build
+----
+This will compile and test the project.
+
+To run the application type this
+[source]
+----
+gradlew run
+----
