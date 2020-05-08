@@ -4,6 +4,8 @@ This project is build using gradle.
 
 Open a prompt/command line
 
+NOTE: In Windows CMD it's gradlew, on Linux it's ./gradlew and in Windows Powershell it's .\gradlew
+
 [source]
 ----
 gradlew build
